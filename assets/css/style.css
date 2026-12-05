@@ -45,14 +45,27 @@ body {
 }
 
 .logo {
-  font-size: 1.4rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.5rem;
   font-weight: 800;
   letter-spacing: 2px;
   color: var(--text);
   text-decoration: none;
 }
 
-.logo span {
+.logo img {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+  transform: scale(1.45);
+  image-rendering: pixelated;
+}
+
+.logo em {
+  font-style: normal;
   color: var(--accent);
 }
 
